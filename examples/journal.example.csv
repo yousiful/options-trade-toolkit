@@ -1,0 +1,21 @@
+date,ticker,strategy,entry,exit,contracts,fees,notes,side
+2026-01-05,SPY,long-call,3.20,4.50,2,2.60,fake trade,long
+2026-01-08,AAPL,bull-put,1.10,0.30,1,1.30,fake trade,short
+2026-01-12,SPY,long-put,2.80,1.40,2,2.60,fake trade,long
+2026-01-15,AAPL,iron-condor,2.40,0.80,1,2.60,fake trade,short
+2026-01-20,SPY,bull-put,1.50,0.40,2,2.60,fake trade,short
+2026-01-23,AAPL,long-call,4.10,2.60,1,1.30,fake trade,long
+2026-01-28,SPY,iron-condor,3.00,1.20,1,2.60,fake trade,short
+2026-02-02,AAPL,bull-put,1.25,2.80,1,1.30,fake trade stopped out,short
+2026-02-05,SPY,long-call,2.90,2.10,2,2.60,fake trade,long
+2026-02-09,SPY,long-put,3.40,2.20,1,1.30,fake trade,long
+2026-02-13,AAPL,iron-condor,2.10,0.70,2,5.20,fake trade,short
+2026-02-18,SPY,bull-put,1.35,0.45,1,1.30,fake trade,short
+2026-02-24,AAPL,long-call,3.60,5.90,1,1.30,fake trade,long
+2026-03-02,SPY,iron-condor,2.70,4.10,1,2.60,fake trade breached,short
+2026-03-06,AAPL,long-put,2.20,1.10,2,2.60,fake trade,long
+2026-03-11,SPY,bull-put,1.60,0.50,1,1.30,fake trade,short
+2026-03-17,AAPL,bull-put,1.20,0.35,2,2.60,fake trade,short
+2026-03-20,SPY,long-call,3.10,4.80,1,1.30,fake trade,long
+2026-03-26,AAPL,iron-condor,2.50,0.90,1,2.60,fake trade,short
+2026-04-01,SPY,long-put,2.60,1.30,1,1.30,fake trade,long

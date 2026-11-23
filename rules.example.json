@@ -1,0 +1,8 @@
+{
+  "max_risk_pct": 2,
+  "max_open_positions": 5,
+  "block_if_earnings_within_days": 7,
+  "min_days_to_expiry": 14,
+  "max_loss_streak": 3,
+  "daily_loss_limit": 500
+}

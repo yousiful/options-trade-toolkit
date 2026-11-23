@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" viewBox="0 0 1200 340" width="1200" height="340" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1020"/>
+      <stop offset="1" stop-color="#141b33"/>
+    </linearGradient>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#ffd54a"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="340" rx="22" fill="url(#bg)"/>
+
+  <text x="600" y="48" text-anchor="middle" fill="#ffffff" font-size="24" font-weight="700">Size it. Check it. Then decide.</text>
+  <text x="600" y="78" text-anchor="middle" fill="#8f9bc4" font-size="16">Free options calculators and a pre-trade checklist. Plain Python, no accounts, no broker.</text>
+
+  <!-- Panel 1: size -->
+  <rect x="50" y="104" width="250" height="168" rx="16" fill="#1b2442" stroke="#2c3866" stroke-width="1.5"/>
+  <text x="175" y="136" text-anchor="middle" fill="#ffd54a" font-size="14" font-weight="700">1. SIZE</text>
+  <text x="175" y="176" text-anchor="middle" fill="#ffffff" font-size="22" font-weight="700">1% risk</text>
+  <text x="175" y="206" text-anchor="middle" fill="#c9d1e8" font-size="13">$25,000 account</text>
+  <text x="175" y="228" text-anchor="middle" fill="#c9d1e8" font-size="13">$250 max loss budget</text>
+  <text x="175" y="254" text-anchor="middle" fill="#8f9bc4" font-size="12">otk size</text>
+
+  <line x1="304" y1="188" x2="336" y2="188" stroke="#ffd54a" stroke-width="2" marker-end="url(#arr)"/>
+
+  <!-- Panel 2: model -->
+  <rect x="340" y="104" width="250" height="168" rx="16" fill="#1b2442" stroke="#2c3866" stroke-width="1.5"/>
+  <text x="465" y="136" text-anchor="middle" fill="#ffd54a" font-size="14" font-weight="700">2. MODEL</text>
+  <polyline points="380,236 430,236 465,196 500,160 550,160" fill="none" stroke="#44cc77" stroke-width="3"/>
+  <line x1="380" y1="198" x2="550" y2="198" stroke="#2c3866" stroke-width="1" stroke-dasharray="4 4"/>
+  <text x="465" y="254" text-anchor="middle" fill="#8f9bc4" font-size="12">otk price / otk spread</text>
+
+  <line x1="594" y1="188" x2="626" y2="188" stroke="#ffd54a" stroke-width="2" marker-end="url(#arr)"/>
+
+  <!-- Panel 3: gate -->
+  <rect x="630" y="104" width="250" height="168" rx="16" fill="#1b2442" stroke="#2c3866" stroke-width="1.5"/>
+  <text x="755" y="136" text-anchor="middle" fill="#ffd54a" font-size="14" font-weight="700">3. GATE</text>
+  <text x="755" y="182" text-anchor="middle" fill="#ff6666" font-size="30" font-weight="700">BLOCK</text>
+  <text x="755" y="210" text-anchor="middle" fill="#c9d1e8" font-size="13">Earnings in 5 days,</text>
+  <text x="755" y="228" text-anchor="middle" fill="#c9d1e8" font-size="13">inside the 7 day window</text>
+  <text x="755" y="254" text-anchor="middle" fill="#8f9bc4" font-size="12">otk gate (exit code 1)</text>
+
+  <line x1="884" y1="188" x2="916" y2="188" stroke="#ffd54a" stroke-width="2" marker-end="url(#arr)"/>
+
+  <!-- Panel 4: journal -->
+  <rect x="920" y="104" width="230" height="168" rx="16" fill="#1b2442" stroke="#2c3866" stroke-width="1.5"/>
+  <text x="1035" y="136" text-anchor="middle" fill="#ffd54a" font-size="14" font-weight="700">4. JOURNAL</text>
+  <text x="1035" y="176" text-anchor="middle" fill="#c9d1e8" font-size="13">Win rate, profit factor</text>
+  <text x="1035" y="198" text-anchor="middle" fill="#c9d1e8" font-size="13">Expectancy, drawdown</text>
+  <text x="1035" y="220" text-anchor="middle" fill="#c9d1e8" font-size="13">Losing streaks</text>
+  <text x="1035" y="254" text-anchor="middle" fill="#8f9bc4" font-size="12">otk journal</text>
+
+  <text x="600" y="312" text-anchor="middle" fill="#8f9bc4" font-size="13">Educational calculators only. Not financial advice.</text>
+</svg>
